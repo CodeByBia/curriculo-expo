@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "CurriculoExpo",
+    "slug": "curriculo-expo",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "platforms": ["ios", "android", "web"],
+    "orientation": "portrait",
+
+    "entryPoint": "expo-router/entry",
+
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}

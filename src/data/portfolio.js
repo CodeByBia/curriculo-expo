@@ -34,12 +34,12 @@ export const projects = [
     name: 'Currículo Mobile',
     stack: 'React Native, Expo',
     description: 'Aplicativo de currículo e portfólio mobile.',
-    link: 'https://github.com/beatrizmartins/curriculo-expo'
+    link: 'https://github.com/CodeByBia/portfolio-nextjs'
   },
   {
     name: 'Projeto Web',
     stack: 'React',
     description: 'Landing page pessoal.',
-    link: 'https://github.com/beatrizmartins/projeto-web'
+    link: 'https://github.com/CodeByBia/express-postgre-atv-main'
   }
 ];

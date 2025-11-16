@@ -3,23 +3,19 @@
     "name": "CurriculoExpo",
     "slug": "curriculo-expo",
     "version": "1.0.0",
+    "scheme": "curriculoexpo",
     "runtimeVersion": {
       "policy": "appVersion"
     },
-    "platforms": [
-      "ios",
-      "android",
-      "web"
-    ],
+    "platforms": ["ios", "android", "web"],
     "orientation": "portrait",
     "entryPoint": "expo-router/entry",
     "updates": {
       "fallbackToCacheTimeout": 0,
       "url": "https://u.expo.dev/29d81f9b-87aa-4297-9448-745c4f4075c1"
     },
-    "assetBundlePatterns": [
-      "**/*"
-    ],
+    "assetBundlePatterns": ["**/*"],
+    "jsEngine": "hermes",
     "extra": {
       "eas": {
         "projectId": "29d81f9b-87aa-4297-9448-745c4f4075c1"
